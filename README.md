@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/kri-jha/leetcode-problems/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/kri-jha/leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/kri-jha/leetcode-problems/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/kri-jha/leetcode-problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/kri-jha/leetcode-problems/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/kri-jha/leetcode-problems/tree/master/0042-trapping-rain-water) |
@@ -99,6 +100,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kri-jha/leetcode-problems/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/kri-jha/leetcode-problems/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/kri-jha/leetcode-problems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/kri-jha/leetcode-problems/tree/master/0229-majority-element-ii) |
@@ -116,6 +118,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kri-jha/leetcode-problems/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/kri-jha/leetcode-problems/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/kri-jha/leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/kri-jha/leetcode-problems/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/kri-jha/leetcode-problems/tree/master/0125-valid-palindrome) |
