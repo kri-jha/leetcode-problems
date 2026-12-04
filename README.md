@@ -125,6 +125,7 @@
 | [0287-find-the-duplicate-number](https://github.com/kri-jha/leetcode-problems/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/kri-jha/leetcode-problems/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/kri-jha/leetcode-problems/tree/master/0455-assign-cookies) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kri-jha/leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -180,6 +181,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/kri-jha/leetcode-problems/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/kri-jha/leetcode-problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/kri-jha/leetcode-problems/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kri-jha/leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Number Theory
 |  |
 | ------- |
