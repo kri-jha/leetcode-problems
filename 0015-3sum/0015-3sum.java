@@ -12,9 +12,9 @@ class Solution {
         for (int i = 0; i < n - 2; i++) {
             
             // Optimization: Agar current element > 0 hai, toh aage sum 0 nahi ban sakta
-            if (nums[i] > 0) {
-                break;
-            }
+            // if (nums[i] > 0) {
+            //     break;
+            // }
             
             // Duplicate skip (Outer loop): Same element ko dubara fix mat karo
             if (i > 0 && nums[i] == nums[i - 1]) {
