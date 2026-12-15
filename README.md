@@ -17,6 +17,7 @@
 | [0085-maximal-rectangle](https://github.com/kri-jha/leetcode-problems/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/kri-jha/leetcode-problems/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/kri-jha/leetcode-problems/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/kri-jha/leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/kri-jha/leetcode-problems/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/kri-jha/leetcode-problems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/kri-jha/leetcode-problems/tree/master/0229-majority-element-ii) |
@@ -134,6 +135,7 @@
 | [0053-maximum-subarray](https://github.com/kri-jha/leetcode-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/kri-jha/leetcode-problems/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/kri-jha/leetcode-problems/tree/master/0085-maximal-rectangle) |
+| [0152-maximum-product-subarray](https://github.com/kri-jha/leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0486-predict-the-winner](https://github.com/kri-jha/leetcode-problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/kri-jha/leetcode-problems/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/kri-jha/leetcode-problems/tree/master/0877-stone-game) |
