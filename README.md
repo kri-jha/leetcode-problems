@@ -36,6 +36,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kri-jha/leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/kri-jha/leetcode-problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/kri-jha/leetcode-problems/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
+| [3193-count-the-number-of-inversions](https://github.com/kri-jha/leetcode-problems/tree/master/3193-count-the-number-of-inversions) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/kri-jha/leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3731-find-missing-elements](https://github.com/kri-jha/leetcode-problems/tree/master/3731-find-missing-elements) |
 ## Binary Search
@@ -144,6 +145,7 @@
 | [0486-predict-the-winner](https://github.com/kri-jha/leetcode-problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/kri-jha/leetcode-problems/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/kri-jha/leetcode-problems/tree/master/0877-stone-game) |
+| [3193-count-the-number-of-inversions](https://github.com/kri-jha/leetcode-problems/tree/master/3193-count-the-number-of-inversions) |
 ## Counting
 |  |
 | ------- |
